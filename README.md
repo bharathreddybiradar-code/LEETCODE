@@ -340,6 +340,7 @@
 | ------- |
 | [0175-combine-two-tables](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0176-second-highest-salary) |
+| [0178-rank-scores](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0178-rank-scores) |
 ## Ordered Set
 |  |
 | ------- |
