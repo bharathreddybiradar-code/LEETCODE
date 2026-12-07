@@ -44,6 +44,7 @@
 | [0567-permutation-in-string](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -204,6 +205,7 @@
 | [0119-pascals-triangle-ii](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0509-fibonacci-number](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -251,6 +253,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0011-container-with-most-water) |
 | [1903-largest-odd-number-in-string](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3947-maximum-number-of-items-from-sale-ii) |
