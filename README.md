@@ -97,6 +97,7 @@
 | [1882-process-tasks-using-servers](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
@@ -187,6 +188,7 @@
 | [0268-missing-number](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0567-permutation-in-string) |
+| [2295-replace-elements-in-an-array](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3934-smallest-unique-subarray](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
@@ -230,6 +232,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sorting
