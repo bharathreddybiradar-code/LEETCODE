@@ -10,7 +10,7 @@ public:
         vector<int> pre(n + 1, -1);
         vector<int> suf(n + 1, m);
 
-        // Match prefixes from left to right
+      
         int j = 0;
 
         for (int i = 0; i < n; i++) {
@@ -24,10 +24,9 @@ public:
             j++;
         }
 
-        // Original string is already a subsequence
         if (pre[n] != -1) return true;
 
-        // Match suffixes from right to left
+      
         j = m - 1;
 
         for (int i = n - 1; i >= 0; i--) {
@@ -41,7 +40,7 @@ public:
             j--;
         }
 
-        // Try replacing each character of s
+      
         for (int i = 0; i < n; i++) {
 
             bool prefixValid = (i == 0 || pre[i] != -1);
