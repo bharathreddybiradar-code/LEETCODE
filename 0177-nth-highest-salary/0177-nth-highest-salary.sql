@@ -1,0 +1,17 @@
+
+CREATE FUNCTION getNthHighestSalary(N INT) RETURNS INT
+BEGIN
+    DECLARE ans INT DEFAULT NULL;
+    DECLARE off INT DEFAULT 0;
+    DECLARE CONTINUE HANDLER FOR NOT FOUND SET ans = NULL;
+
+    SET off = N - 1;
+
+    SELECT DISTINCT salary
+    INTO ans
+    FROM Employee
+    ORDER BY salary DESC
+    LIMIT off, 1;
+
+    RETURN ans;
+END
