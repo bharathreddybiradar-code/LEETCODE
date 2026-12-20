@@ -103,6 +103,7 @@
 | [1929-concatenation-of-array](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
@@ -344,6 +345,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
@@ -402,6 +404,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [2104-sum-of-subarray-ranges](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
