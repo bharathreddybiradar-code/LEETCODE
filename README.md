@@ -13,6 +13,7 @@
 | [0189-rotate-array](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -463,4 +464,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
