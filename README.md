@@ -6,6 +6,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0043-multiply-strings) |
 | [0048-rotate-image](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0069-sqrtx) |
@@ -38,6 +39,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0020-valid-parentheses) |
+| [0043-multiply-strings](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0043-multiply-strings) |
 | [0125-valid-palindrome](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0168-excel-sheet-column-title) |
 | [0205-isomorphic-strings](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0205-isomorphic-strings) |
@@ -261,6 +263,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0043-multiply-strings](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/bharathreddybiradar-code/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
